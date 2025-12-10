@@ -1,4 +1,4 @@
-# Deploy Key Setup for Java-NeoVim Repository
+# Deploy Key Setup for Githhub Repository
 
 This guide shows how to securely generate a deploy key, configure SSH, and connect to your GitHub repository without affecting existing local changes.
 
@@ -62,16 +62,13 @@ chmod 644 ~/.ssh/known_hosts
 
 ---
 
-## 6. Update Your Local Repository to Use the Deploy Key
+## 6. Test SSH repo and Clone it 
 
 ```bash
-cd /path/to/Java-NeoVim
-
-git remote set-url origin git@github-javanvim:Merlinssearch/Java-NeoVim.git
 ssh -T git@github-javanvim
-git fetch
 ```
-
+```bash
+git clone ..... 
 ---
 
 ## 7. Configure Git Identity
@@ -80,27 +77,10 @@ git fetch
 git config --global user.name "Maxim Ott"
 git config --global user.email "maxim.ott@example.com"
 ```
-
 ---
-
-## 8. Test SSH Connection
+## 8. Using Git Normally
 
 ```bash
-ssh -T git@github-javanvim
-```
-
-Expected output:
-
-```
-Hi <username>! You've successfully authenticated, but GitHub does not provide shell access.
-```
-
----
-
-## 9. Using Git Normally
-
-```bash
-git pull origin main
 git add .
 git commit -m "Your commit message"
 git push origin main
