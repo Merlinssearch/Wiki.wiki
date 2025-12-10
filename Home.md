@@ -66,9 +66,9 @@ chmod 644 ~/.ssh/known_hosts
 
 ```bash
 ssh -T git@github-javanvim
-```
-```bash
+
 git clone ..... 
+```
 ---
 
 ## 7. Configure Git Identity
